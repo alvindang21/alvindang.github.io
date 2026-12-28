@@ -4,7 +4,6 @@ import { Section } from "@/components/section";
 import { TextLink } from "@/components/text-link";
 import { WorkList } from "@/components/work-list";
 import { experience } from "@/data/experience";
-import { interests } from "@/data/interests";
 import { posts } from "@/data/posts";
 import { projects } from "@/data/projects";
 
@@ -42,7 +41,11 @@ export default function Home() {
       </Section>
 
       <Section title="Interests">
-        <IconList items={interests} />
+        <p>
+          My favourite games are Final Fantasy VII and Diablo II, and I spent
+          about five years playing a lot of Teamfight Tactics. I’m also a
+          lifelong Raptors fan.
+        </p>
       </Section>
     </>
   );

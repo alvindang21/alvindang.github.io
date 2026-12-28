@@ -16,9 +16,8 @@ npm run build   # also type-checks
 
 | To change | Edit |
 | --- | --- |
-| Intro | `src/app/page.tsx` |
-| Jobs | `src/data/experience.ts` |
-| Interests | `src/data/interests.ts` |
+| Intro and interests | `src/app/page.tsx` |
+| Jobs | `src/data/experience.tsx` |
 | Projects | `src/data/projects.ts` |
 | Essays | `src/data/posts.ts` |
 | Email, social and Substack links | `src/data/links.ts` |

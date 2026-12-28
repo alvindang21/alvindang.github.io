@@ -1,4 +1,7 @@
+import type { ReactNode } from "react";
+
 import type { CompanyMarkName } from "@/components/company-mark";
+import { TextLink } from "@/components/text-link";
 
 export interface Experience {
   company: string;
@@ -7,7 +10,7 @@ export interface Experience {
   dates: string;
   /** Newest first. */
   roles: string[];
-  summary?: string;
+  summary?: ReactNode;
 }
 
 export const experience: Experience[] = [
@@ -21,7 +24,7 @@ export const experience: Experience[] = [
       "Director, Lifecycle Marketing",
     ],
     summary:
-      "Started by building lifecycle marketing. Now scaling it and product growth.",
+      "I joined to build lifecycle marketing. These days I’m scaling that and product growth.",
   },
   {
     company: "Homebase",
@@ -30,7 +33,7 @@ export const experience: Experience[] = [
     dates: "Sep 2022 – Feb 2025",
     roles: ["Director, Lifecycle Marketing", "Consultant"],
     summary:
-      "Built and scaled lifecycle marketing from 0 to 1. Led an experimental product growth squad at the same time, tackling referrals, virality and acquisition across two audiences.",
+      "I came in as a consultant and stayed to build lifecycle marketing from zero. Alongside that, I led an experimental product growth squad working on referrals, virality and acquisition for two audiences.",
   },
   {
     company: "Wealthsimple",
@@ -38,8 +41,17 @@ export const experience: Experience[] = [
     url: "https://wealthsimple.com",
     dates: "2018 – 2022",
     roles: ["Growth Product Manager", "Head of Lifecycle Marketing"],
-    summary:
-      "Built, executed and scaled the lifecycle marketing strategy and function, growing the team from 1 to 8 and messaging from 10M+ to 1B+ messages a year. Expanded from a single product, Invest, to a multi-product function across three mobile apps. Built the first version of TLDR, now billed as Canada’s most-read financial newsletter. Then led two new product growth functions: marketing technology and dotcom acquisition.",
+    summary: (
+      <>
+        I started with one product and a team of one. By the time I became a
+        product manager, lifecycle marketing was a team of eight covering three
+        mobile apps, and we’d gone from 10M+ messages a year to more than a
+        billion. Along the way I built the first version of{" "}
+        <TextLink href="https://www.wealthsimple.com/en-ca/tldr">TLDR</TextLink>
+        , now billed as Canada’s most-read financial newsletter. As a PM, I led
+        two new growth functions: marketing technology and dotcom acquisition.
+      </>
+    ),
   },
   {
     company: "Shopify",
@@ -48,7 +60,7 @@ export const experience: Experience[] = [
     dates: "2016 – 2018",
     roles: ["Marketing Automation"],
     summary:
-      "Part of the early growth team. Led and scaled the global marketing automation function from 100K to 650K merchants, across multiple languages and product lines. Produced billions of emails a year.",
+      "I was on the early growth team and led global marketing automation as it went from 100K merchants to 650K. It ran in several languages, across several product lines, and sent billions of emails a year.",
   },
   {
     company: "Ariad Communications",

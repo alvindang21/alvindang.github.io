@@ -13,7 +13,7 @@ const hanken = Hanken_Grotesk({
   subsets: ["latin"],
 });
 
-const description = "Alvin Dang lives in Toronto and works in marketing.";
+const description = "Alvin Dang works in marketing and product growth.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://alvindang.com"),

@@ -13,8 +13,8 @@ export default function About() {
       <h1 className="sr-only">About</h1>
       <div className="prose-gap">
         <p>
-          I’ve worked in marketing since 2013, at a phone maker, a commerce
-          platform, an investing app and software for small businesses.
+          I’ve worked in tech for over a decade, mostly in product growth and
+          lifecycle marketing.
         </p>
         <p>
           Below is a fuller picture of my work and what I’m into.
@@ -22,7 +22,7 @@ export default function About() {
       </div>
 
       <Section title="Work">
-        <div className="grid gap-10">
+        <div className="grid gap-4">
           {experience.map((job) => (
             <article
               key={job.company}
@@ -37,10 +37,14 @@ export default function About() {
               <h3>
                 <TextLink href={job.url}>{job.company}</TextLink>
               </h3>
-              <span className="text-[0.875em] text-soft">{job.years}</span>
-              <p className="col-span-2 col-start-2 text-soft">{job.role}</p>
+              {job.years && (
+                <span className="text-[0.875em] text-soft">{job.years}</span>
+              )}
+              {job.role && (
+                <p className="col-span-2 col-start-2 text-soft">{job.role}</p>
+              )}
               {job.summary && (
-                <p className="col-span-2 col-start-2 mt-3">{job.summary}</p>
+                <p className="col-span-2 col-start-2">{job.summary}</p>
               )}
             </article>
           ))}

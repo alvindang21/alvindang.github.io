@@ -9,22 +9,22 @@ export interface Interest {
 export const interests: Interest[] = [
   {
     name: "Games",
-    description: "Final Fantasy VII, Diablo II and Teamfight Tactics.",
+    description: "Final Fantasy VII and Diablo II.",
     icon: "games",
   },
   {
     name: "Clothes",
-    description: "The Row, Lemaire, Issey Miyake.",
+    description: "Lemaire.",
     icon: "clothes",
   },
   {
     name: "Coffee",
-    description: "Amateur barista, mediocre home cook.",
+    description: "Amateur barista.",
     icon: "coffee",
   },
   {
-    name: "Basketball",
-    description: "Lifelong Raptors fan.",
-    icon: "basketball",
+    name: "Cooking",
+    description: "Avid home cook.",
+    icon: "cooking",
   },
 ];

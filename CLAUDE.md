@@ -16,7 +16,7 @@ npm run build   # also type-checks
 
 | To change | Edit |
 | --- | --- |
-| Home page intro | `src/app/page.tsx` |
+| Intro | `src/app/page.tsx` |
 | Jobs | `src/data/experience.ts` |
 | Interests | `src/data/interests.ts` |
 | Projects | `src/data/projects.ts` |
@@ -30,8 +30,9 @@ lists are empty. Adding the first entry turns them on.
 
 ## Design rules
 
-- One 640px column and one text size (17px on a 28px line). Weight and color
-  carry the hierarchy, not size.
+- One page: intro, work, interests. `/about` redirects home.
+- One 640px column and one text size (17px on a 28px line), apart from the
+  larger opening line. Weight and color carry the hierarchy, not size.
 - Neutral grays only, in light and dark. The theme follows the device until
   the visitor switches it.
 - Hanken Grotesk, loaded through `next/font`.

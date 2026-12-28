@@ -30,7 +30,6 @@ export const metadata: Metadata = {
 };
 
 const links = [
-  { href: "/about", label: "About" },
   ...(posts.length > 0 ? [{ href: "/writing", label: "Writing" }] : []),
   ...(projects.length > 0 ? [{ href: "/projects", label: "Projects" }] : []),
 ];
@@ -52,7 +51,7 @@ export default function RootLayout({
               <Link href="/" className="font-[560]">
                 Alvin Dang
               </Link>
-              <SiteNav links={links} />
+              {links.length > 0 && <SiteNav links={links} />}
             </header>
             <main>{children}</main>
             <SiteFooter />

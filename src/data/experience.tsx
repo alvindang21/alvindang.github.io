@@ -24,7 +24,7 @@ export const experience: Experience[] = [
       "Director, Lifecycle Marketing",
     ],
     summary:
-      "I joined to build lifecycle marketing. These days I’m scaling that and product growth.",
+      "Joined to build lifecycle marketing. Now scaling it alongside product growth.",
   },
   {
     company: "Homebase",
@@ -33,7 +33,7 @@ export const experience: Experience[] = [
     dates: "Sep 2022 – Feb 2025",
     roles: ["Director, Lifecycle Marketing", "Consultant"],
     summary:
-      "I came in as a consultant and stayed to build lifecycle marketing from zero. Alongside that, I led an experimental product growth squad working on referrals, virality and acquisition for two audiences.",
+      "Came in as a consultant and stayed to build lifecycle marketing from zero. Also led an experimental product growth squad working on referrals, virality and acquisition for two audiences.",
   },
   {
     company: "Wealthsimple",
@@ -43,13 +43,13 @@ export const experience: Experience[] = [
     roles: ["Growth Product Manager", "Head of Lifecycle Marketing"],
     summary: (
       <>
-        I started with one product and a team of one. By the time I became a
-        product manager, lifecycle marketing was a team of eight covering three
-        mobile apps, and we’d gone from 10M+ messages a year to more than a
-        billion. Along the way I built the first version of{" "}
+        Started with one product and a team of one, then grew lifecycle
+        marketing to eight people, three mobile apps and more than a billion
+        messages a year, up from 10M+. Built the first version of{" "}
         <TextLink href="https://www.wealthsimple.com/en-ca/tldr">TLDR</TextLink>
-        , now billed as Canada’s most-read financial newsletter. As a PM, I led
-        two new growth functions: marketing technology and dotcom acquisition.
+        , now billed as Canada’s most-read financial newsletter. Later moved
+        into product to lead two new growth functions: marketing technology and
+        dotcom acquisition.
       </>
     ),
   },
@@ -60,7 +60,7 @@ export const experience: Experience[] = [
     dates: "2016 – 2018",
     roles: ["Marketing Automation"],
     summary:
-      "I was on the early growth team and led global marketing automation as it went from 100K merchants to 650K. It ran in several languages, across several product lines, and sent billions of emails a year.",
+      "Joined the early growth team and led global marketing automation as it went from 100K merchants to 650K. Sent billions of emails a year, in several languages and across several product lines.",
   },
   {
     company: "Ariad Communications",

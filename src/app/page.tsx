@@ -11,16 +11,18 @@ export default function Home() {
   return (
     <>
       <h1 className="sr-only">Alvin Dang</h1>
-      <p className="opener mb-7">I ask everyone how they make their coffee.</p>
+      <p className="opener mb-7">
+        I build marketing and growth from the ground up.
+      </p>
       <div className="prose-gap">
         <p>
-          I work in marketing and product growth at{" "}
-          <TextLink href="https://relayfi.com">Relay</TextLink>, and I’ve worked
-          in tech for over a decade.
+          I’ve worked in tech for over a decade. At Wealthsimple, Homebase and
+          now <TextLink href="https://relayfi.com">Relay</TextLink>, I started
+          with lifecycle marketing and ended up leading product growth as well.
         </p>
         <p>
-          After hours I’m usually cooking, making coffee or building something
-          with AI.
+          I look for the small change that moves something much bigger, at work
+          and in the things I build with AI after hours.
         </p>
       </div>
 
@@ -42,9 +44,10 @@ export default function Home() {
 
       <Section title="Interests">
         <p>
-          My favourite games are Final Fantasy VII and Diablo II, and I spent
-          about five years playing a lot of Teamfight Tactics. I’m also a
-          lifelong Raptors fan.
+          My favourite games are Final Fantasy VII and Diablo II. I reached
+          Challenger, the top rank in Teamfight Tactics, for multiple sets
+          before I stopped playing seriously. Away from games, I’m a home cook,
+          an amateur barista and a lifelong Raptors fan.
         </p>
       </Section>
     </>

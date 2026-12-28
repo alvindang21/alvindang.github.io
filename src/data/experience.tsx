@@ -33,7 +33,7 @@ export const experience: Experience[] = [
     dates: "Sep 2022 – Feb 2025",
     roles: ["Director, Lifecycle Marketing", "Consultant"],
     summary:
-      "Came in as a consultant and stayed to build lifecycle marketing from scratch. Also led a small product growth team that tested new ways to bring in customers, including referrals.",
+      "Came in as a consultant and stayed to build lifecycle marketing from scratch. Also led an experimental product growth team that tested new ways to bring in customers, including referrals.",
   },
   {
     company: "Wealthsimple",
@@ -44,10 +44,11 @@ export const experience: Experience[] = [
     summary: (
       <>
         Took lifecycle marketing from a team of one to a team of eight, and from
-        10 million messages a year to more than a billion. Helped start{" "}
+        more than 10 million messages a year to more than a billion. Helped
+        start{" "}
         <TextLink href="https://www.wealthsimple.com/en-ca/tldr">TLDR</TextLink>
         , now billed as Canada’s most-read financial newsletter. Later moved
-        into product to lead two new teams, one for marketing technology and one
+        into product to lead two new functions, one for marketing technology and one
         for bringing in customers through the website.
       </>
     ),

@@ -13,7 +13,7 @@ const hanken = Hanken_Grotesk({
   subsets: ["latin"],
 });
 
-const description = "Alvin Dang builds growth teams from scratch.";
+const description = "Alvin Dang builds growth marketing from scratch.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://alvindang.com"),

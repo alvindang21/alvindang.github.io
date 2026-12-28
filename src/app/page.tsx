@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <>
       <h1 className="sr-only">Alvin Dang</h1>
-      <p className="opener mb-7">I build growth teams from scratch.</p>
+      <p className="opener mb-7">I build growth marketing from scratch.</p>
       <div className="prose-gap">
         <p>
           At Wealthsimple, Homebase and now{" "}
@@ -45,7 +45,7 @@ export default function Home() {
       <Section title="Interests">
         <p>
           My favourite games are Final Fantasy VII and Diablo II. I reached
-          Challenger, the top rank in Teamfight Tactics, in several seasons,
+          Challenger, the top rank in Teamfight Tactics, for multiple sets,
           though I no longer play seriously. Away from games, I’m a home cook,
           an amateur barista and a lifelong Raptors fan.
         </p>

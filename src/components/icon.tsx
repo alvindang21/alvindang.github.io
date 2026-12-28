@@ -14,6 +14,12 @@ const paths = {
   cooking: (
     <path d="M3 7H13V11.5C13 12.8 12.3 13.5 11 13.5H5C3.7 13.5 3 12.8 3 11.5ZM1 8.5H3M13 8.5H15M2.5 5H13.5M8 5V3.5" />
   ),
+  basketball: (
+    <>
+      <circle cx="8" cy="8" r="6.7" />
+      <path d="M1.3 8H14.7M8 1.3V14.7M3.3 3.3C6 6 6 10 3.3 12.7M12.7 3.3C10 6 10 10 12.7 12.7" />
+    </>
+  ),
 };
 
 export type IconName = keyof typeof paths;

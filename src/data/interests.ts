@@ -14,7 +14,7 @@ export const interests: Interest[] = [
   },
   {
     name: "Clothes",
-    description: "Lemaire.",
+    description: "The Row, Lemaire, Issey Miyake.",
     icon: "clothes",
   },
   {
@@ -26,5 +26,10 @@ export const interests: Interest[] = [
     name: "Cooking",
     description: "Avid home cook.",
     icon: "cooking",
+  },
+  {
+    name: "Basketball",
+    description: "Lifelong Raptors fan.",
+    icon: "basketball",
   },
 ];

@@ -22,7 +22,7 @@ export default function About() {
       </div>
 
       <Section title="Work">
-        <div className="grid gap-4">
+        <div className="grid gap-10">
           {experience.map((job) => (
             <article
               key={job.company}
@@ -35,16 +35,16 @@ export default function About() {
                 {job.company[0]}
               </span>
               <h3>
-                <TextLink href={job.url}>{job.company}</TextLink>
+                {job.url ? (
+                  <TextLink href={job.url}>{job.company}</TextLink>
+                ) : (
+                  job.company
+                )}
               </h3>
-              {job.years && (
-                <span className="text-[0.875em] text-soft">{job.years}</span>
-              )}
-              {job.role && (
-                <p className="col-span-2 col-start-2 text-soft">{job.role}</p>
-              )}
+              <span className="text-[0.875em] text-soft">{job.years}</span>
+              <p className="col-span-2 col-start-2 text-soft">{job.role}</p>
               {job.summary && (
-                <p className="col-span-2 col-start-2">{job.summary}</p>
+                <p className="col-span-2 col-start-2 mt-3">{job.summary}</p>
               )}
             </article>
           ))}

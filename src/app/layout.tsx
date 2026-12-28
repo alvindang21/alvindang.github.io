@@ -1,49 +1,63 @@
 import type { Metadata } from "next";
-import { Fraunces } from "next/font/google";
+import { Hanken_Grotesk } from "next/font/google";
+import Link from "next/link";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteNav } from "@/components/site-nav";
 import { ThemeProvider } from "@/components/theme-provider";
-import { ThemeToggle } from "@/components/theme-toggle";
+import { posts } from "@/data/posts";
+import { projects } from "@/data/projects";
 import "./globals.css";
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
+const hanken = Hanken_Grotesk({
+  variable: "--font-hanken",
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  style: ["normal", "italic"],
 });
 
+const description =
+  "Alvin Dang lives in Toronto, works in marketing and makes small software.";
+
 export const metadata: Metadata = {
-  title: "Alvin Dang",
-  description: "Alvin Dang. Lifecycle marketing, Toronto.",
+  metadataBase: new URL("https://alvindang.com"),
+  title: { default: "Alvin Dang", template: "%s · Alvin Dang" },
+  description,
   icons: { icon: "/favicon.svg" },
   openGraph: {
-    title: "Alvin Dang",
-    description: "Alvin Dang. Lifecycle marketing, Toronto.",
-    url: "https://alvindang.com",
+    description,
     siteName: "Alvin Dang",
     locale: "en_US",
     type: "website",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Alvin Dang",
-    description: "Alvin Dang. Lifecycle marketing, Toronto.",
-  },
+  twitter: { card: "summary" },
 };
+
+const links = [
+  { href: "/about", label: "About" },
+  ...(posts.length > 0 ? [{ href: "/writing", label: "Writing" }] : []),
+  ...(projects.length > 0 ? [{ href: "/projects", label: "Projects" }] : []),
+];
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={fraunces.variable}>
+      <body className={hanken.variable}>
         <ThemeProvider
           attribute="class"
-          defaultTheme="dark"
-          enableSystem={false}
+          defaultTheme="system"
+          enableSystem
           disableTransitionOnChange
         >
-          <ThemeToggle />
-          <main>{children}</main>
+          <div className="mx-auto max-w-[688px] px-6 pt-12 pb-12 sm:pt-32">
+            <header className="mb-14 sm:mb-[72px] sm:flex sm:items-center sm:justify-between">
+              <Link href="/" className="font-[560]">
+                Alvin Dang
+              </Link>
+              <SiteNav links={links} />
+            </header>
+            <main>{children}</main>
+            <SiteFooter />
+          </div>
         </ThemeProvider>
       </body>
     </html>

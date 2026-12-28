@@ -1,47 +1,43 @@
 export interface Experience {
-  year: number;
+  years: string;
   role: string;
   company: string;
   url: string;
-  tagline: string;
+  summary?: string;
 }
 
 export const experience: Experience[] = [
   {
-    year: 2025,
+    years: "2025 – Present",
     role: "Director of Lifecycle Marketing",
     company: "Relay",
     url: "https://relayfi.com",
-    tagline: "a financial platform built for small-business owners.",
   },
   {
-    year: 2022,
+    years: "2022",
     role: "Director of Lifecycle Marketing",
     company: "Homebase",
     url: "https://joinhomebase.com",
-    tagline: "a workforce platform for hourly teams.",
   },
   {
-    year: 2018,
+    years: "2018",
     role: "Head of Lifecycle Marketing",
     company: "Wealthsimple",
     url: "https://wealthsimple.com",
-    tagline:
-      "where I built the function from scratch and launched TLDR, a financial newsletter that became one of Canada's most-read.",
+    summary:
+      "Built the function from scratch and launched TLDR, which became one of Canada’s most-read newsletters.",
   },
   {
-    year: 2016,
+    years: "2016",
     role: "Marketing Automation",
     company: "Shopify",
     url: "https://shopify.com",
-    tagline:
-      "part of the original growth team scaling the platform through its post-IPO era.",
+    summary: "Part of the original growth team, after the IPO.",
   },
   {
-    year: 2013,
+    years: "2013",
     role: "Marketing Specialist",
     company: "BlackBerry",
     url: "https://blackberry.com",
-    tagline: "when the smartphone they made was still the one everyone wanted.",
   },
 ];

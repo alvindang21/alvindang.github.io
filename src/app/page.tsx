@@ -11,16 +11,19 @@ export default function Home() {
   return (
     <>
       <h1 className="sr-only">Alvin Dang</h1>
-      <p className="opener mb-7">
-        I build marketing and growth from the ground up.
-      </p>
+      <p className="opener mb-7">I build growth teams from scratch.</p>
       <div className="prose-gap">
         <p>
-          I’ve worked in tech for over a decade. At Wealthsimple, Homebase and
-          now <TextLink href="https://relayfi.com">Relay</TextLink>, I started
-          with lifecycle marketing and ended up leading product growth as well.
+          At Wealthsimple, Homebase and now{" "}
+          <TextLink href="https://relayfi.com">Relay</TextLink>, I started with
+          lifecycle marketing: the emails, notifications and in-app messages
+          people get once they sign up. Each time, I also took on product
+          growth: getting people to join, start using the product and stay.
         </p>
-        <p>I look for the small change that moves something much bigger.</p>
+        <p>
+          After more than a decade in tech, what I enjoy most is still building
+          a first version with a small team and finding out whether it works.
+        </p>
       </div>
 
       {projects.length > 0 && (
@@ -42,8 +45,8 @@ export default function Home() {
       <Section title="Interests">
         <p>
           My favourite games are Final Fantasy VII and Diablo II. I reached
-          Challenger, the top rank in Teamfight Tactics, for multiple sets
-          before I stopped playing seriously. Away from games, I’m a home cook,
+          Challenger, the top rank in Teamfight Tactics, in several seasons,
+          though I no longer play seriously. Away from games, I’m a home cook,
           an amateur barista and a lifelong Raptors fan.
         </p>
       </Section>

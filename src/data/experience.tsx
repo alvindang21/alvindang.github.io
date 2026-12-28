@@ -24,7 +24,7 @@ export const experience: Experience[] = [
       "Director, Lifecycle Marketing",
     ],
     summary:
-      "Joined to build lifecycle marketing. Now scaling it alongside product growth.",
+      "Joined to build lifecycle marketing for a banking platform used by small businesses. Now scaling it alongside product growth.",
   },
   {
     company: "Homebase",
@@ -33,7 +33,7 @@ export const experience: Experience[] = [
     dates: "Sep 2022 – Feb 2025",
     roles: ["Director, Lifecycle Marketing", "Consultant"],
     summary:
-      "Came in as a consultant and stayed to build lifecycle marketing from zero. Also led an experimental product growth squad working on referrals, virality and acquisition for two audiences.",
+      "Came in as a consultant and stayed to build lifecycle marketing from scratch. Also led a small product growth team that tested new ways to bring in customers, including referrals.",
   },
   {
     company: "Wealthsimple",
@@ -43,13 +43,12 @@ export const experience: Experience[] = [
     roles: ["Growth Product Manager", "Head of Lifecycle Marketing"],
     summary: (
       <>
-        Started with one product and a team of one, then grew lifecycle
-        marketing to eight people, three mobile apps and more than a billion
-        messages a year, up from 10M+. Built the first version of{" "}
+        Took lifecycle marketing from a team of one to a team of eight, and from
+        10 million messages a year to more than a billion. Helped start{" "}
         <TextLink href="https://www.wealthsimple.com/en-ca/tldr">TLDR</TextLink>
         , now billed as Canada’s most-read financial newsletter. Later moved
-        into product to lead two new growth functions: marketing technology and
-        dotcom acquisition.
+        into product to lead two new teams, one for marketing technology and one
+        for bringing in customers through the website.
       </>
     ),
   },
@@ -60,7 +59,7 @@ export const experience: Experience[] = [
     dates: "2016 – 2018",
     roles: ["Marketing Automation"],
     summary:
-      "Joined the early growth team and led global marketing automation as it went from 100K merchants to 650K. Sent billions of emails a year, in several languages and across several product lines.",
+      "Joined the early growth team and scaled its automated email from 100,000 merchants to 650,000, across several languages and products.",
   },
   {
     company: "Ariad Communications",

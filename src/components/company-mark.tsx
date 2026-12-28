@@ -48,7 +48,7 @@ export function CompanyMark({
       viewBox={marks[name].viewBox}
       fill="currentColor"
       aria-hidden
-      className="mt-0.5 size-6 text-heading"
+      className="mt-0.5 size-6 text-black dark:text-white"
     >
       <path d={marks[name].path} />
     </svg>

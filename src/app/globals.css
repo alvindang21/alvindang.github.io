@@ -116,15 +116,6 @@
     text-decoration-color: currentColor;
   }
 
-  .role + .role {
-    margin-top: 6px;
-  }
-
-  /* More room after a role that has details under it. */
-  .role:has(> :nth-child(2)) + .role {
-    margin-top: 20px;
-  }
-
   .company-link {
     text-decoration: underline;
     text-decoration-color: transparent;

@@ -52,17 +52,23 @@ const paths = {
 
 export type IconName = keyof typeof paths;
 
-export function Icon({ name }: { name: IconName }) {
+export function Icon({
+  name,
+  large = false,
+}: {
+  name: IconName;
+  large?: boolean;
+}) {
   return (
     <svg
       viewBox="0 0 16 16"
       fill="none"
       stroke="currentColor"
-      strokeWidth="1.5"
+      strokeWidth={large ? 1 : 1.5}
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden
-      className="mt-[7px] size-3.5"
+      className={large ? "mt-0.5 size-6" : "mt-[7px] size-3.5"}
     >
       {paths[name]}
     </svg>

@@ -116,6 +116,18 @@
     text-decoration-color: currentColor;
   }
 
+  .company-link {
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    transition: text-decoration-color 0.16s;
+  }
+
+  .company-link:hover {
+    text-decoration-color: currentColor;
+  }
+
   .footer-icon {
     position: relative;
     color: var(--soft);

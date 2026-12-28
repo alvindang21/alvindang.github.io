@@ -10,11 +10,11 @@ interface Item {
 
 export function IconList({ items }: { items: Item[] }) {
   return (
-    <ul className="grid gap-4">
+    <ul className="border-b border-rule">
       {items.map((item) => (
         <li
           key={item.name}
-          className="grid grid-cols-[32px_minmax(0,1fr)] sm:grid-cols-[36px_128px_minmax(0,1fr)]"
+          className="grid grid-cols-[32px_minmax(0,1fr)] border-t border-rule py-4 sm:grid-cols-[36px_128px_minmax(0,1fr)]"
         >
           <Icon name={item.icon} />
           <span>

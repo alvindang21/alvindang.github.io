@@ -30,7 +30,8 @@ lists are empty. Adding the first entry turns them on.
 
 ## Design rules
 
-- One page: intro, work, interests. `/about` redirects home.
+- One page: intro, work, interests. `/about` redirects home. The work list
+  shows each role; a single role's dates sit beside the company name.
 - One 640px column and one text size (17px on a 28px line), apart from the
   larger opening line. Weight and color carry the hierarchy, not size.
 - Neutral grays only, in light and dark. The theme follows the device until

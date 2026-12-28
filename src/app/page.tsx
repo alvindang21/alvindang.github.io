@@ -20,10 +20,7 @@ export default function Home() {
           now <TextLink href="https://relayfi.com">Relay</TextLink>, I started
           with lifecycle marketing and ended up leading product growth as well.
         </p>
-        <p>
-          I look for the small change that moves something much bigger, at work
-          and in the things I build with AI after hours.
-        </p>
+        <p>I look for the small change that moves something much bigger.</p>
       </div>
 
       {projects.length > 0 && (

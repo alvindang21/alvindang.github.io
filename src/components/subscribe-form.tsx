@@ -4,7 +4,7 @@ import { SUBSTACK_SUBSCRIBE } from "@/data/links";
 export function SubscribeForm() {
   return (
     <section className="mt-14 sm:mt-16">
-      <p>To stay up to date with what I’m making, join my mailing list.</p>
+      <p>To hear when I publish something, join my mailing list.</p>
       <form
         action={SUBSTACK_SUBSCRIBE}
         target="_blank"

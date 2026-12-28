@@ -12,9 +12,8 @@ export default function Home() {
       <h1 className="sr-only">Alvin Dang</h1>
       <div className="prose-gap">
         <p>
-          I live in Toronto, where I work in marketing at{" "}
-          <TextLink href="https://relayfi.com">Relay</TextLink> and make small
-          software of my own.
+          I live in Toronto and work in marketing at{" "}
+          <TextLink href="https://relayfi.com">Relay</TextLink>.
         </p>
         <p>
           Previously at{" "}

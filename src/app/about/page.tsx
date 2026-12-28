@@ -17,8 +17,7 @@ export default function About() {
           platform, an investing app and software for small businesses.
         </p>
         <p>
-          Lately I’ve been making my own things too. Below is a fuller picture
-          of my work and what I’m into.
+          Below is a fuller picture of my work and what I’m into.
         </p>
       </div>
 

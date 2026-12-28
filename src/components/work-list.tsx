@@ -1,4 +1,4 @@
-import { Icon } from "@/components/icon";
+import { CompanyMark } from "@/components/company-mark";
 import type { Experience } from "@/data/experience";
 
 export function WorkList({ jobs }: { jobs: Experience[] }) {
@@ -13,7 +13,7 @@ export function WorkList({ jobs }: { jobs: Experience[] }) {
             key={job.company}
             className="grid grid-cols-[40px_minmax(0,1fr)]"
           >
-            <Icon name={job.icon} large />
+            <CompanyMark name={job.mark} company={job.company} />
             <div>
               <div className="flex justify-between gap-4">
                 <h3>
@@ -37,23 +37,26 @@ export function WorkList({ jobs }: { jobs: Experience[] }) {
                 )}
               </div>
 
-              <div className="grid gap-1.5 text-soft sm:gap-0">
-                {job.roles.map((role) => (
-                  <div
-                    key={role.title}
-                    className="sm:flex sm:justify-between sm:gap-4"
-                  >
-                    <p>{role.title}</p>
+              {job.roles.map((role) => (
+                <div key={role.title} className="role">
+                  <div className="text-soft sm:flex sm:justify-between sm:gap-4">
+                    <h4>{role.title}</h4>
                     <p
                       className={`shrink-0 text-[0.875em] ${onlyRole ? "sm:hidden" : ""}`}
                     >
                       {role.dates}
                     </p>
                   </div>
-                ))}
-              </div>
-
-              <p className="mt-3">{job.summary}</p>
+                  {role.summary && <p className="mt-3">{role.summary}</p>}
+                  {role.accomplishments && (
+                    <ul className="mt-3 grid list-disc gap-1.5 pl-[18px] marker:text-soft">
+                      {role.accomplishments.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              ))}
             </div>
           </article>
         );

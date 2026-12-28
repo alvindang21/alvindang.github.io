@@ -23,6 +23,7 @@ npm run build   # also type-checks
 | Essays | `src/data/posts.ts` |
 | Email, social and Substack links | `src/data/links.ts` |
 | Icons | `src/components/icon.tsx` (16px grid, 1.5px line) |
+| Company logos | `src/components/company-mark.tsx` (single color, from each company's own logo) |
 | Colors and type | `src/app/globals.css` |
 
 Projects and Writing are hidden everywhere, including the menu, while their

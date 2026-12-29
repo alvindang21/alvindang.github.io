@@ -1,77 +1,55 @@
+import { IconList } from "@/components/icon-list";
+import { PostList } from "@/components/post-list";
+import { Section } from "@/components/section";
+import { TextLink } from "@/components/text-link";
+import { WorkList } from "@/components/work-list";
 import { experience } from "@/data/experience";
+import { posts } from "@/data/posts";
+import { projects } from "@/data/projects";
 
 export default function Home() {
   return (
-    <div className="pt-[clamp(5rem,12vh,8rem)] pb-[clamp(4rem,10vh,6rem)] pr-[clamp(1.5rem,5vw,3rem)] pl-[clamp(2rem,8vw,8rem)]">
-      <div className="mb-[clamp(5rem,14vh,9rem)] animate-rise">
-        <h1 className="relative font-serif text-[clamp(1.6rem,3.2vw,2.2rem)] font-light leading-none tracking-[-0.02em] mb-3">
-          <strong className="font-medium">Alvin Dang</strong>
-          <span
-            aria-hidden
-            className="block w-[120px] h-px mt-[1.1rem] bg-[var(--rule)]"
-          />
-        </h1>
+    <>
+      <h1 className="sr-only">Alvin Dang</h1>
+      <p className="opener mb-7">I build growth marketing from scratch.</p>
+      <div className="prose-gap">
+        <p>
+          At Wealthsimple, Homebase and now{" "}
+          <TextLink href="https://relayfi.com">Relay</TextLink>, I started with
+          lifecycle marketing: the emails, notifications and in-app messages
+          people get once they sign up. Each time, I also took on product
+          growth: getting people to join, start using the product and stay.
+        </p>
+        <p>
+          After more than a decade in tech, what I enjoy most is still building
+          a first version with a small team and finding out whether it works.
+        </p>
       </div>
 
-      {experience.map((job, i) => (
-        <article
-          key={job.year}
-          className="grid grid-cols-[64px_1fr] gap-x-8 items-baseline mb-[clamp(1.6rem,4vh,2.4rem)] animate-rise"
-          style={{ animationDelay: `${0.04 * (i + 1)}s` }}
-        >
-          <h2 className="text-[1.05rem] font-light leading-[1.55] tracking-[-0.005em] text-[var(--soft)] m-0">
-            {job.year}
-          </h2>
-          <p className="text-[1.05rem] font-light leading-[1.55] tracking-[-0.005em] text-[var(--foreground)] m-0 max-w-[690px]">
-            <strong className="font-medium">{job.role}</strong> at{" "}
-            <a
-              href={job.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="link-bloom"
-            >
-              {job.company}
-            </a>
-            , {job.tagline}
-          </p>
-        </article>
-      ))}
+      {projects.length > 0 && (
+        <Section title="Active projects">
+          <IconList items={projects} />
+        </Section>
+      )}
 
-      <nav
-        className="grid grid-cols-[64px_1fr] gap-x-8 mt-[clamp(7rem,18vh,12rem)] text-[1.05rem] animate-rise"
-        style={{ animationDelay: "0.3s" }}
-      >
-        <span />
-        <div className="flex flex-wrap gap-[1.4rem]">
-          <a href="mailto:alvin@alvindang.com" className="link-bloom italic">
-            Email
-          </a>
-          <a
-            href="https://linkedin.com/in/alvindang"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link-bloom italic"
-          >
-            LinkedIn
-          </a>
-          <a
-            href="https://x.com/alvindang"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link-bloom italic"
-          >
-            X
-          </a>
-          <a
-            href="https://substack.com/@alvindang"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link-bloom italic"
-          >
-            Substack
-          </a>
-        </div>
-      </nav>
-    </div>
+      {posts.length > 0 && (
+        <Section title="Latest writing">
+          <PostList posts={posts.slice(0, 3)} />
+        </Section>
+      )}
+
+      <Section title="Work">
+        <WorkList jobs={experience} />
+      </Section>
+
+      <Section title="Interests">
+        <p>
+          My favourite games are Final Fantasy VII and Diablo II. I reached
+          Challenger, the top rank in Teamfight Tactics, for multiple sets,
+          though I no longer play seriously. Away from games, I’m a home cook,
+          an amateur barista and a lifelong Raptors fan.
+        </p>
+      </Section>
+    </>
   );
 }

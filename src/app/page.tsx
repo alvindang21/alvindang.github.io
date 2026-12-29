@@ -1,3 +1,6 @@
+import Image from "next/image";
+
+import portrait from "@/assets/alvin-dang.jpg";
 import { IconList } from "@/components/icon-list";
 import { PostList } from "@/components/post-list";
 import { Section } from "@/components/section";
@@ -12,7 +15,14 @@ export default function Home() {
     <>
       <h1 className="sr-only">Alvin Dang</h1>
       <p className="opener mb-7">I build growth marketing from scratch.</p>
-      <div className="prose-gap">
+      <div className="prose-gap flow-root">
+        <Image
+          src={portrait}
+          alt="Portrait of Alvin Dang"
+          sizes="(min-width: 640px) 176px, 112px"
+          preload
+          className="float-right mt-1.5 mb-4 ml-6 w-28 rounded-lg sm:w-44 dark:brightness-85"
+        />
         <p>
           At Wealthsimple, Homebase and now{" "}
           <TextLink href="https://relayfi.com">Relay</TextLink>, I started with

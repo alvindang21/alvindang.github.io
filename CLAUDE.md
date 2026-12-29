@@ -17,6 +17,7 @@ npm run build   # also type-checks
 | To change | Edit |
 | --- | --- |
 | Intro and interests | `src/app/page.tsx` |
+| Portrait | `src/assets/alvin-dang.jpg` (white background, dimmed slightly in dark) |
 | Jobs | `src/data/experience.tsx` |
 | Projects | `src/data/projects.ts` |
 | Essays | `src/data/posts.ts` |

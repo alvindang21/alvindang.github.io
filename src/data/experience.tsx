@@ -24,7 +24,7 @@ export const experience: Experience[] = [
       "Director, Lifecycle Marketing",
     ],
     summary:
-      "Joined to build lifecycle marketing. The work has since grown to cover how small businesses find Relay, start using it and keep using it.",
+      "Joined to build lifecycle marketing. Also took on product growth, from how small businesses find Relay to what keeps them using it.",
   },
   {
     company: "Homebase",
@@ -33,7 +33,7 @@ export const experience: Experience[] = [
     dates: "Sep 2022 – Feb 2025",
     roles: ["Director, Lifecycle Marketing", "Consultant"],
     summary:
-      "Started as a consultant and stayed to build lifecycle marketing from scratch. Also led a product growth team that tested ways to attract customers through referrals and the product itself.",
+      "Started as a consultant and stayed to build lifecycle marketing from scratch. Also led a product growth team that tested referrals and other ways to bring in customers for two audiences.",
   },
   {
     company: "Wealthsimple",
@@ -45,13 +45,13 @@ export const experience: Experience[] = [
       <>
         Grew the lifecycle marketing team from one person to eight, including
         engineers. Expanded its work from one product to several across three
-        mobile apps, and from more than 10 million messages a year to more than
-        a billion. Helped start{" "}
+        mobile apps. Annual message volume grew from more than 10 million to
+        more than a billion. Helped start{" "}
         <TextLink href="https://www.wealthsimple.com/en-ca/tldr">TLDR</TextLink>
         , which Wealthsimple calls Canada’s most-read financial newsletter.
-        Moved into product management to lead two new functions: the technology
-        for running and measuring marketing, and customer growth through the
-        website.
+        Moved into product management to lead two new functions, marketing
+        technology and customer growth through the website. The role covered
+        experimentation, attribution and measurement across channels.
       </>
     ),
   },

@@ -26,13 +26,13 @@ export default function Home() {
           className="float-right mt-1.5 mb-4 ml-6 w-28 rounded-lg sm:w-44 dark:brightness-85"
         />
         <p>
-          I’ve worked in both marketing and product, on how people find a
-          product, start using it and keep coming back.
+          I’ve worked across marketing and product to help people find a
+          product, get started and keep coming back.
         </p>
         <p>
           At Wealthsimple, I grew a team from one person to eight, including
-          engineers, then moved into product management to lead marketing
-          technology, experiments and measurement. I’m now at{" "}
+          engineers. I later moved into product management to lead marketing
+          technology and customer growth through the website. I’m now at{" "}
           <TextLink href="https://relayfi.com">Relay</TextLink>, a banking
           platform for small businesses.
         </p>

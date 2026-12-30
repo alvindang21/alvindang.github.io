@@ -24,7 +24,7 @@ export const experience: Experience[] = [
       "Director, Lifecycle Marketing",
     ],
     summary:
-      "Joined to build lifecycle marketing for a banking platform used by small businesses. Now scaling it alongside product growth.",
+      "Joined to build lifecycle marketing for a banking platform used by small businesses. Now also working on product growth: how those businesses find the product, start using it and stay.",
   },
   {
     company: "Homebase",
@@ -33,7 +33,7 @@ export const experience: Experience[] = [
     dates: "Sep 2022 – Feb 2025",
     roles: ["Director, Lifecycle Marketing", "Consultant"],
     summary:
-      "Came in as a consultant and stayed to build lifecycle marketing from scratch. Also led an experimental product growth team that tested new ways to bring in customers, including referrals.",
+      "Started as a consultant and stayed to build lifecycle marketing from scratch. Also led an experimental product growth team that tested referrals and other ways to bring in customers.",
   },
   {
     company: "Wealthsimple",
@@ -43,13 +43,13 @@ export const experience: Experience[] = [
     roles: ["Growth Product Manager", "Head of Lifecycle Marketing"],
     summary: (
       <>
-        Took lifecycle marketing from a team of one to a team of eight, and from
-        more than 10 million messages a year to more than a billion. Helped
-        start{" "}
+        Built the lifecycle marketing team from one person to eight, including
+        engineers. Expanded its work from one product to several, and from more
+        than 10 million messages a year to more than a billion. Helped start{" "}
         <TextLink href="https://www.wealthsimple.com/en-ca/tldr">TLDR</TextLink>
-        , now billed as Canada’s most-read financial newsletter. Later moved
-        into product to lead two new functions, one for marketing technology and one
-        for bringing in customers through the website.
+        , which Wealthsimple calls Canada’s most-read financial newsletter. Then
+        moved into product management to lead marketing technology, including
+        experiments and measurement, and customer growth through the website.
       </>
     ),
   },
@@ -60,7 +60,7 @@ export const experience: Experience[] = [
     dates: "2016 – 2018",
     roles: ["Marketing Automation"],
     summary:
-      "Joined the early growth team and scaled its automated email from 100,000 merchants to 650,000, across several languages and products.",
+      "Joined the early growth team and led automated marketing worldwide. Expanded its reach from 100,000 merchants to 650,000, across several languages and products.",
   },
   {
     company: "Ariad Communications",

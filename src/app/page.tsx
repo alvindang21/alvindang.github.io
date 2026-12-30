@@ -15,7 +15,7 @@ export default function Home() {
     <>
       <h1 className="sr-only">Alvin Dang</h1>
       <p className="opener mb-7">
-        I solve problems and build systems that help companies grow.
+        I build teams and systems that help companies grow.
       </p>
       <div className="prose-gap flow-root">
         <Image
@@ -26,14 +26,13 @@ export default function Home() {
           className="float-right mt-1.5 mb-4 ml-6 w-28 rounded-lg sm:w-44 dark:brightness-85"
         />
         <p>
-          I work across marketing and product. That has meant bringing in new
-          customers, helping them get started and stay, and measuring what
-          works.
+          I’ve worked in both marketing and product, on how people find a
+          product, start using it and keep coming back.
         </p>
         <p>
-          Much of that I built from scratch. At Wealthsimple, I grew a team from
-          one person to eight, helped start a newsletter, and later led
-          marketing technology. I’m now at{" "}
+          At Wealthsimple, I grew a team from one person to eight, including
+          engineers, then moved into product management to lead marketing
+          technology, experiments and measurement. I’m now at{" "}
           <TextLink href="https://relayfi.com">Relay</TextLink>, a banking
           platform for small businesses.
         </p>

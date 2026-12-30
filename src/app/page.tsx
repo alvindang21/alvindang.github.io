@@ -14,7 +14,9 @@ export default function Home() {
   return (
     <>
       <h1 className="sr-only">Alvin Dang</h1>
-      <p className="opener mb-7">I build growth marketing from scratch.</p>
+      <p className="opener mb-7">
+        I build teams and systems that help companies grow.
+      </p>
       <div className="prose-gap flow-root">
         <Image
           src={portrait}
@@ -24,15 +26,15 @@ export default function Home() {
           className="float-right mt-1.5 mb-4 ml-6 w-28 rounded-lg sm:w-44 dark:brightness-85"
         />
         <p>
-          At Wealthsimple, Homebase and now{" "}
-          <TextLink href="https://relayfi.com">Relay</TextLink>, I started with
-          lifecycle marketing: the emails, notifications and in-app messages
-          people get once they sign up. Each time, I also took on product
-          growth: getting people to join, start using the product and stay.
+          I’ve worked across marketing and product to help people find a
+          product, get started and keep coming back.
         </p>
         <p>
-          After more than a decade in tech, what I enjoy most is still building
-          a first version with a small team and finding out whether it works.
+          At Wealthsimple, I grew a team from one person to eight, including
+          engineers. I later moved into product management to lead marketing
+          technology and customer growth through the website. I’m now at{" "}
+          <TextLink href="https://relayfi.com">Relay</TextLink>, a banking
+          platform for small businesses.
         </p>
       </div>
 
